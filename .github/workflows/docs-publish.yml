@@ -10,7 +10,7 @@ on:
 
 jobs:
   publish:
-    uses: apollographql/docs/.github/workflows/publish.yml@main
+    uses: apollographql/docs/.github/workflows/publish.yml@b7b07061ae2743c49ee1a5f490303cfe5d2fd90a  # main
     secrets:
       NETLIFY_SITE_ID: ${{ secrets.NETLIFY_SITE_ID }}
       NETLIFY_AUTH_TOKEN: ${{ secrets.NETLIFY_AUTH_TOKEN }}
